@@ -395,6 +395,8 @@ WebViewのAPIの一部を自分で実装しつつ、Xamarin.Formsコントロー
 どちらのアプローチでも同等のことができます。
 (internalイベントは本家WebView、MessagingCenterは本家Mapで使われている実装です)
 
+---
+
 ## Xamarin.Formsコントロールにinternalイベントを用意してRendererに購読させるパターン
 
 1. Xamarin.Formsコントロールにinternalイベントを定義
