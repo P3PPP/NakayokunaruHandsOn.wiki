@@ -23,13 +23,16 @@ Xamarin.Formsを使ったことがない人や、「Hello Worldくらい」な�
 
 **目次**
 
-* Xamarin.Formsコントロールの仕組みを理解する
-    * Rendererのカスタムポイントを理解する
+* Xamarin.Formsコントロールの仕組みを理解する(前説資料)
 * Xamarin.Formsコントロールのプロパティをネイティブコントロールに反映させる方法を理解する
 * Xamarin.FormsコントロールのイベントをRendererから発火する方法を理解する
 * Xamarin.FormsコントロールからネイティブコントロールのAPIを呼ぶ方法を理解する
 
-### BoxView(もどき)を実装しよう
+### 前説資料
+
+[Xamarin.FormのViewとRendererについての解説(PowerPoint Online)](https://1drv.ms/p/s!Av9C9Yg-TJaVgoBV2KleQfdelSmDLg)
+
+### BoxViewもどきを実装する
 
 カラーとコーナー半径のプロパティを持ち、クリックイベントに対応したオリジナルのBoxViewを実装します。
 
@@ -38,7 +41,7 @@ Xamarin.Formsを使ったことがない人や、「Hello Worldくらい」な�
 * Xamarin.Formsコントロールのプロパティをネイティブコントロールに反映させる方法を理解する
 * Xamarin.FormsコントロールのイベントをRendererから発火する方法を理解する
 
-### WebViewの機能を一部実装しよう
+### WebViewもどきを実装する
 
 WebViewの「進む」、「戻る」機能を実装してネイティブコントロールのAPIを呼ぶ方法を学びます。
 さらにパラメータを取るAPIとしてJavascript評価機能も実装します。
