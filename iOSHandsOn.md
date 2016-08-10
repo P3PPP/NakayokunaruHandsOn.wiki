@@ -395,6 +395,30 @@ WebViewのAPIの一部を自分で実装しつつ、Xamarin.Formsコントロー
 どちらのアプローチでも同等のことができます。
 (internalイベントは本家WebView、MessagingCenterは本家Mapで使われている実装です)
 
+**App Transport Securityの無効化**
+
+動作確認でインターネットに接続するのでATSを無効にしておきます。
+
+info.plist に以下の設定を追加してください
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  :
+(省略)
+  :
+    <!-- ここを追加 -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
+```
+
 ---
 
 ## Xamarin.Formsコントロールにinternalイベントを用意してRendererに購読させるパターン
